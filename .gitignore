@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.matplotlib/
+.env
+.venv/
+venv/
+
+# Local market data cache. Regenerate with:
+# python3 main.py --refresh-cache
+data/*.csv
+
